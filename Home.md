@@ -10,7 +10,7 @@ This set of scripts is for use in the Preheim lab only! Although this set of scr
 Please follow these steps in order to best make use of this resource and contribute to the best and most functional pipeline for 16S rRNA analysis.
 
 ### Step 1: Download and archive your raw sequence data
-Download sequences into the data folder and also onto the lab Sequence Backup hard drive. Protocols for this can be found in the JHBox PreheimLab_material folder under Computational Resources -> Data Download and Archiving
+Download sequences into the data folder and also onto the lab Sequence Backup hard drive. Protocols for this can be found in the JHBox PreheimLab_material -> Computational Resources -> Data Download and Archiving
 
 ### Step 2: Clone this repository
 If you have not already done so, make a github account. This way, you can also contribute to the upkeep of this set of scripts. With your github account, you can fork this repository, then clone your version onto MARCC. This way, you will make a record of your analysis for publication, you can also potentially contribute to updating this file, if something needs to be fixed or updated. 
