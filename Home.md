@@ -12,8 +12,8 @@ Please follow these steps in order to best make use of this resource and contrib
 ### Step 1: Download and archive your raw sequence data
 Download sequences into the data folder and also onto the lab Sequence Backup hard drive. Protocols for this can be found in the JHBox PreheimLab_material -> Computational Resources -> Data Download and Archiving
 
-### Step 2: Clone this repository
-If you have not already done so, make a github account. This way, you can also contribute to the upkeep of this set of scripts. With your github account, you can fork this repository, then clone your version onto MARCC. This way, you will make a record of your analysis for publication, you can also potentially contribute to updating this file, if something needs to be fixed or updated. 
+### Step 2: Fork this repository for each project
+If you have not already done so, make a github account. This way, you can also contribute to the up-keep of this set of scripts. With your github account, you can fork this repository, then clone your version onto MARCC. This way, you will make a record of your analysis for publication, you can also potentially contribute to updating this file, if something needs to be fixed or updated. 
 To get git on MARCC:
 
 `ml git`
@@ -22,11 +22,40 @@ To clone you repository, copy the link and clone (or you can clone directly from
 
 `git clone https://github.com/spacocha/PreheimLab_16S_SOPs.git`
 
-Now you can enter into the folder that was just created and start to follow the directions in the README files.
+Now you can enter into the folder that was just created and use the scripts and files associated with this analysis.
 
-### Step 3: Set -up your computational environment for this analysis
+### Step 3: Set -up your data folder
 You will find a data folder in the git repository. This is where you should cp raw sequence files that will be used. I don't recommend linking to the archived data, in case you accidentally edit or remove it. Instead, just copy the files to the data with the following structure. DO NOT ADD THE DATA FILES TO THE GIT REPOSITORY
 
 Foreach sequencing run, copy the sequencing folder, or at least all of the important files to a folder of the same name in data. This should include the mapping file, which should be validated with google sheets Keemei plug in from QIIME2. See QIIME2 for details (https://keemei.qiime2.org/).
+
+### Step 4: Set up the analysis folder
+You will also find an analysis folder in the git repository. This is where you should make folders based on which analysis you will do. For each sequencing run in the dataset, make a new directory and run either emp_single or emp_paired sequence analysis. Both have specific instructions about how to set up the analysis folder. Look at the README files in analysis for specific directions.
+
+### Step 5: Configure the variables for your specific analysis
+Each script comes with it's own configuration file, where user specific information is added. Copy this from the main folder into the analysis folder you are working with and edit the variable names according to your specific paths and file names. Most importantly, set up the TMPDIR variable, otherwise it will fail with large files.
+
+### Step 6: Run the analysis 
+Path to the script file and you should run it as (e.g.):
+`sbatch ../../../scripts/qiime2_merge_sequence_runs.csh`
+
+I've included some important SBATCH variables, including running on lrgmem, and for maximum amount of time, which will be appropriate for most jobs. These can be copied to this folder and edited if necessary.
+
+### Step 7: Store you specific scripts and variables on github
+Add your variables files to the git and push to the on-line repository
+`git add ./analysis/combined_dir/config.txt
+git commit -a
+git push origin master`
+
+These commands (or similar), will add the ./analysis/combined_dir/config.txt file to the repository, commit it and put it online. This will make publication easier. Any altered scripts should also be tracked.
+
+### Step 8. Report and bugs on the issues pages
+If you encountered any bugs, submit it as an issue. if you have a fix, please report it. If it's something that needs to be fixed about the files or scripts themselves (e.g. up-dates to available software, bugs), submit a pull request with the changes, or contact me directly to make sure they get changed in the SOP for the rest to use. No need to keep out of date scripts around when you fixed it.
+
+You can also contribute to the wiki or directions. Just let me know what you want to fix.
+
+Thanks!
+09/16/19
+
 
 
