@@ -30,7 +30,7 @@ You will find a data folder in the git repository. This is where you should cp r
 Foreach sequencing run, copy the sequencing folder, or at least all of the important files to a folder of the same name in data. This should include the mapping file, which should be validated with google sheets Keemei plug in from QIIME2. See QIIME2 for details (https://keemei.qiime2.org/).
 
 ### Step 4: Set up the analysis folder
-You will also find an analysis folder in the git repository. This is where you should make folders based on which analysis you will do. For each sequencing run in the dataset, make a new directory and run either emp_single or emp_paired sequence analysis. Both have specific instructions about how to set up the analysis folder. Look at the README files in analysis for specific directions.
+You will also find an analysis folder in the git repository. This is where you should make folders based on which analysis you will do. For each sequencing run in the dataset, make a new directory and run either emp_single or emp_paired sequence analysis. Both have specific instructions about how to set up the analysis folder. Look at the README files in analysis for specific directions. The best strategy is to link to the copied data files on scratch or work with hard links using the names required for each type of analysis.
 
 ### Step 5: Configure the variables for your specific analysis
 Each script comes with it's own configuration file, where user specific information is added. Copy this from the main folder into the analysis folder you are working with and edit the variable names according to your specific paths and file names. Most importantly, set up the TMPDIR variable, otherwise it will fail with large files.
