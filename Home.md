@@ -37,21 +37,25 @@ Each script comes with it's own configuration file, where user specific informat
 
 You also need to make some of the analyses work with a headless server like MARCC:
 Check, does this file exist with the words "backend: Agg" somewhere?
+
 `more $HOME/.config/matplotlib/matplotlibrc`
 
 If not, execute the following one time:
+
 `mkdir -p $HOME/.config/matplotlib/`
 `echo "backend: Agg" >> $HOME/.config/matplotlib/matplotlibrc`
 
 
 ### Step 6: Run the analysis 
 Path to the script file and you should run it as (e.g.):
+
 `sbatch ../../../scripts/qiime2_merge_sequence_runs.csh`
 
 I've included some important SBATCH variables in the script, including running on lrgmem partition, and for maximum amount of time, which will be appropriate for most jobs. These can be copied to this folder and edited if necessary.
 
 ### Step 7: Store you specific scripts and variables on github
 Add your variables files to the git and push to the on-line repository
+
 `git add ./analysis/combined_dir/config.txt
 git commit -a
 git push origin master`
