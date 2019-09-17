@@ -35,11 +35,20 @@ You will also find an analysis folder in the git repository. This is where you s
 ### Step 5: Configure the variables for your specific analysis
 Each script comes with it's own configuration file, where user specific information is added. Copy this from the main folder into the analysis folder you are working with and edit the variable names according to your specific paths and file names. Most importantly, set up the TMPDIR variable, otherwise it will fail with large files.
 
+You also need to make some of the analyses work with a headless server like MARCC:
+Check, does this file exist with the words "backend: Agg" somewhere?
+`more $HOME/.config/matplotlib/matplotlibrc`
+
+If not, execute the following one time:
+`mkdir -p $HOME/.config/matplotlib/`
+`echo "backend: Agg" >> $HOME/.config/matplotlib/matplotlibrc`
+
+
 ### Step 6: Run the analysis 
 Path to the script file and you should run it as (e.g.):
 `sbatch ../../../scripts/qiime2_merge_sequence_runs.csh`
 
-I've included some important SBATCH variables, including running on lrgmem, and for maximum amount of time, which will be appropriate for most jobs. These can be copied to this folder and edited if necessary.
+I've included some important SBATCH variables in the script, including running on lrgmem partition, and for maximum amount of time, which will be appropriate for most jobs. These can be copied to this folder and edited if necessary.
 
 ### Step 7: Store you specific scripts and variables on github
 Add your variables files to the git and push to the on-line repository
