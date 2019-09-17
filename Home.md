@@ -62,8 +62,8 @@ git push origin master`
 
 These commands (or similar), will add the ./analysis/combined_dir/config.txt file to the repository, commit it and put it online. This will make publication easier. Any altered scripts should also be tracked.
 
-### Step 8. Report and bugs on the issues pages
-If you encountered any bugs, submit it as an issue. if you have a fix, please report it. If it's something that needs to be fixed about the files or scripts themselves (e.g. up-dates to available software, bugs), submit a pull request with the changes, or contact me directly to make sure they get changed in the SOP for the rest to use. No need to keep out of date scripts around when you fixed it.
+### Step 8. Report bugs on the issues pages
+If you encountered any bugs or issues, submit it as an issue (second tab of this git). If you have a fix, please report it as well. If it's something that needs to be fixed about the files or scripts themselves (e.g. up-dates to available software, bugs), submit a pull request with the changes, or contact me directly to make sure they get changed in the SOP for the rest to use. No need to keep out of date scripts around when you fixed it.
 
 You can also contribute to the wiki or directions. Just let me know what you want to fix.
 
